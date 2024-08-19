@@ -2,15 +2,14 @@
 
 
 ### Topics
-
-* [Regular Expressions]()
-* [N-gram Models]()
-* [Parts of Speech and Name Entities]()
-* [RNN]()
-* [NLP Applications - Machine Translation, Information Retrieval,...]()
-* [Fine Tuning specific purposes LLM from HF]()
-* [Intro to Speech Technologies (PyTorch)]()
-* [Text-to-Speech, Speech-to-Text]()
+* [Introduction to NLP with SpaCy]()
+* [Regular Expressions for NLP]()
+* [NLP with Recurrent Neural Networks]()
+* [Introduction to Semantic Search]()
+* [Introduction to Information Extraction ]()
+* [Text pre-processing for NLP]()
+* [Introdution to Speech Technology]()
+* [Speech-to-Text with Whisper AI]()
 
 ### References
 
